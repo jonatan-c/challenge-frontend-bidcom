@@ -48,6 +48,7 @@ npm run start
 ```bash
 npm run dev              # dev server
 npm run test             # vitest (unit + integración)
+npm run test:coverage    # vitest con reporte de coverage
 npm run storybook        # storybook en :6006
 ```
 
